@@ -1,0 +1,13 @@
+{
+  "model": "FlexCNN 32-64-320",
+  "params": 1025866,
+  "test_accuracy": 0.9109,
+  "val_accuracy": 0.9168,
+  "size_mb": 3.9163942337036133,
+  "latency_b1_ms": 0.2013335000015104,
+  "limits": {
+    "latency_ms": 50,
+    "size_mb": 5
+  },
+  "meets_limits": true
+}
