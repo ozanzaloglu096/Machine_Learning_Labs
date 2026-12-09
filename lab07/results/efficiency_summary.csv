@@ -1,0 +1,6 @@
+model,data_epochs_of_55k,test_acc,nonzero_params,size_kb,macs_executed,latency_b1_ms,mac_energy_uJ_estimate
+Baseline,5,0.9109,1025866,4010.3877,4845184,0.2048,22.2878
+Unstructured 90%,5 + 3,0.9199,102970,809.3789,4845184,0.3576,22.2878
+Structured 50%,5 + 3,0.9167,510090,1995.6377,1521024,0.1492,6.9967
+"Student, plain",5,0.9023,105866,416.6377,1117056,0.1404,5.1385
+"Student, distilled",5 + 5 (teacher),0.8999,105866,416.6377,1117056,0.1411,5.1385
