@@ -1,0 +1,36 @@
+column,check,count
+age,type int,0
+age,range 17-90,0
+fnlwgt,type int,0
+education-num,type int,0
+capital-gain,type int,0
+capital-gain,range 0-99999,0
+capital-loss,type int,0
+capital-loss,range 0-4356,0
+hours-per-week,type int,0
+hours-per-week,range 1-99,0
+workclass,type category,0
+education,type category,0
+marital-status,type category,0
+occupation,type category,0
+relationship,type category,0
+race,type category,0
+sex,type category,0
+native-country,type category,0
+income,type category,0
+age,missing ('?' or null),0
+fnlwgt,missing ('?' or null),0
+education-num,missing ('?' or null),0
+capital-gain,missing ('?' or null),0
+capital-loss,missing ('?' or null),0
+hours-per-week,missing ('?' or null),0
+workclass,missing ('?' or null),2799
+education,missing ('?' or null),0
+marital-status,missing ('?' or null),0
+occupation,missing ('?' or null),2809
+relationship,missing ('?' or null),0
+race,missing ('?' or null),0
+sex,missing ('?' or null),0
+native-country,missing ('?' or null),857
+income,missing ('?' or null),0
+(all columns),exact duplicate rows (beyond the first),52

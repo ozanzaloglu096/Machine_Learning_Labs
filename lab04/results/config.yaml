@@ -1,0 +1,18 @@
+dataset: adult
+openml_version: 2
+test_size: 0.3
+random_state: 42
+clip_percentiles:
+- 1
+- 99
+raw_rows: 48842
+raw_columns: 15
+train_rows_before_dedup: 34189
+train_rows: 34165
+test_rows: 14653
+features_after_encoding: 107
+label_conflict_groups: 5
+label_conflict_rows: 10
+reviewed_rows_flagged: 0
+positive_rate: 0.2393
+sha256: 747c94920b2e081762cf61d5b30b7b849dc3f94505c2875e5b18d33426b2f46a
