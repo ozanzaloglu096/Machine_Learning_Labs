@@ -1,0 +1,14 @@
+model: cnn            # best accuracy in Lab 3
+seed: 42
+epochs: 5
+batch_size: 128
+accumulation: 1       # micro-batches per optimizer step
+optimizer: adam       # adam | sgd
+lr: 0.001
+momentum: 0.9
+scheduler: none       # none | step | cosine | plateau
+stop_after: 0         # simulate an interruption after this epoch (0 = off)
+resume: false
+checkpoint: ""        # file name inside lab06/checkpoints
+experiment: lab06
+run_name: default

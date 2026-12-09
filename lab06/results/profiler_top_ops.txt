@@ -1,0 +1,20 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                             aten::convolution_backward        46.23%     606.426ms        50.90%     667.713ms       6.677ms           100  
+enumerate(DataLoader)#_SingleProcessDataLoaderIter._...        17.35%     227.559ms        25.05%     328.570ms       6.571ms            50  
+                      aten::_nnpack_spatial_convolution         8.46%     111.031ms         8.47%     111.087ms       1.111ms           100  
+                          aten::max_pool2d_with_indices         5.54%      72.662ms         5.54%      72.662ms     726.623us           100  
+                                              aten::sum         2.49%      32.703ms         3.00%      39.404ms       3.066us         12850  
+                               aten::threshold_backward         1.88%      24.672ms         1.88%      24.672ms     246.720us           100  
+                                            aten::fill_         1.46%      19.164ms         1.46%      19.164ms       1.474us         13000  
+                                           aten::select         1.46%      19.088ms         1.89%      24.851ms       0.555us         44800  
+                                        aten::clamp_min         1.33%      17.454ms         1.33%      17.454ms     174.537us           100  
+                 aten::max_pool2d_with_indices_backward         1.02%      13.421ms         2.17%      28.479ms     284.785us           100  
+                                            aten::copy_         0.99%      12.978ms         0.99%      12.978ms       0.390us         33250  
+                                       aten::as_strided         0.71%       9.339ms         0.71%       9.339ms       0.145us         64350  
+     autograd::engine::evaluate_function: ReluBackward0         0.70%       9.150ms         2.59%      33.987ms     339.869us           100  
+                                              aten::div         0.69%       9.033ms         1.24%      16.203ms       2.418us          6700  
+                                         aten::_to_copy         0.65%       8.513ms         1.67%      21.853ms       1.071us         20400  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 1.312s

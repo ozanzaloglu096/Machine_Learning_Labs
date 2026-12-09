@@ -1,0 +1,6 @@
+run,test_acc,final_val_loss
+"SGD+momentum, constant",0.9022,0.275
+"SGD+momentum, StepLR",0.9139,0.2418
+"SGD+momentum, CosineAnnealingLR",0.9143,0.2359
+"SGD+momentum, ReduceLROnPlateau",0.9022,0.275
+"Adam, constant",0.9046,0.2487

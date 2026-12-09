@@ -1,0 +1,5 @@
+stage,full_epoch_s,profiler_50_steps_s,full_epoch_share_pct,profiler_share_pct
+data loading,2.289,0.329,21.555,25.109
+forward,1.854,0.216,17.459,16.465
+backward,6.353,0.751,59.815,57.289
+optimizer,0.124,0.015,1.172,1.137
