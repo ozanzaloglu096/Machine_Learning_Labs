@@ -1,0 +1,9 @@
+metric,value
+max_abs_difference_10k_images,1.239776611328125e-05
+within_1e-4,True
+onnx_test_acc,0.9109
+onnx_size_kb,4008.8095703125
+pytorch_b1_ms,0.19127099999938224
+onnxruntime_b1_ms,0.06652049999988918
+pytorch_b128_ms,9.305354000000321
+onnxruntime_b128_ms,5.8428130000010015

@@ -1,0 +1,4 @@
+calibration,test_acc
+500 random training images,0.9117
+500 sandals only,0.9123
+500 random images at 25% contrast,0.6786

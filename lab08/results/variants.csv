@@ -1,0 +1,8 @@
+variant,test_acc,size_kb,latency_b1_ms,latency_b128_ms
+baseline,0.9109,4010.3877,0.1951,9.4638
+pruned,0.9167,1995.6377,0.1478,4.3998
+distilled,0.8999,416.6377,0.1421,4.0685
+dynamic quant,0.9112,1062.374,0.2954,9.6356
+static quant,0.9117,1009.4814,0.2934,6.8348
+pruned + quant,0.9172,505.6689,0.2045,2.9503
+distilled + quant,0.8994,110.1689,0.189,3.7879

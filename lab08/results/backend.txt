@@ -1,0 +1,3 @@
+machine: arm64
+backend: qnnpack
+supported: ['qnnpack', 'none']
