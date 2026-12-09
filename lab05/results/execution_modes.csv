@@ -1,0 +1,13 @@
+model,batch,mode,setup_s,median_ms,speedup_vs_eager
+MLP,1,eager,0.0,0.0418,1.0
+MLP,1,jit.trace,0.032,0.0237,1.7661
+MLP,1,torch.compile,5.388,0.0438,0.9544
+MLP,128,eager,0.0,0.1115,1.0
+MLP,128,jit.trace,0.018,0.0826,1.3491
+MLP,128,torch.compile,0.649,0.2006,0.5559
+CNN,1,eager,0.0,0.1389,1.0
+CNN,1,jit.trace,0.021,0.1023,1.3576
+CNN,1,torch.compile,0.999,0.1074,1.2934
+CNN,128,eager,0.0,4.0122,1.0
+CNN,128,jit.trace,0.062,4.023,0.9973
+CNN,128,torch.compile,0.875,2.6908,1.4911

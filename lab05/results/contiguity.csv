@@ -1,0 +1,7 @@
+view,operation,contiguous_ms,non_contiguous_ms,slowdown
+every 4th column,sum,0.1043,0.9601,9.2062
+every 4th column,add to contiguous tensor,0.9156,1.6944,1.8504
+every 4th column,copy to 1-D (clone + flatten),0.6082,1.4425,2.3717
+transpose,sum,0.1035,0.1148,1.1089
+transpose,add to contiguous tensor,0.8605,1.3638,1.5849
+transpose,copy to 1-D (clone + flatten),0.623,4.6023,7.3876

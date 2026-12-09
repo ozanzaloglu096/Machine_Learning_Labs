@@ -1,0 +1,9 @@
+metric,value
+max_abs_diff_vs_pytorch,0.0
+max_abs_diff_vs_numerical,6.717959522006822e-10
+engine_test_acc,0.9966666666666667
+pytorch_test_acc,0.9966666666666667
+max_weight_difference_after_training,4.440892098500626e-15
+engine_epoch_ms,71.80029099999973
+pytorch_epoch_ms,1.8575829999996074
+pytorch_speedup,38.65253450317693

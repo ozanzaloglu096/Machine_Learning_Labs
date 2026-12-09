@@ -1,0 +1,4 @@
+big: shape (2000, 8000), dtype torch.float32, stride (8000, 1), contiguous True
+big[:, ::4]: shape (2000, 2000), dtype torch.float32, stride (8000, 4), contiguous False
+transpose: shape (2000, 2000), dtype torch.float32, stride (1, 2000), contiguous False
+transpose.contiguous(): shape (2000, 2000), dtype torch.float32, stride (2000, 1), contiguous True
