@@ -1,0 +1,9 @@
+metric,value
+first_run_ms,0.4533
+second_run_ms,0.1845
+warmup_10th_ms,0.1142
+p50_ms,0.1142
+p95_ms,0.1211
+p99_ms,0.1301
+max_ms,0.133
+throughput_per_s,8695.7119

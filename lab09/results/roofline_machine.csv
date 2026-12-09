@@ -1,0 +1,7 @@
+metric,value
+cpu,Apple M2
+cores,8
+torch_threads,4
+best_measured_gflop_s,1373.1
+measured_bandwidth_gb_s,70.6
+machine_balance_flop_per_byte,19.46
