@@ -1,0 +1,3 @@
+width,batch,forward_ms,backward_ms
+16,32,0.01652,0.01735
+64,32,0.02369,0.02813
