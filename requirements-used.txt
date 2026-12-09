@@ -1,0 +1,18 @@
+# Versions that produced the committed results (Python 3.9.6, macOS 15.7.9, Apple M2)
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.13.1
+matplotlib==3.9.4
+torch==2.8.0
+torchvision==0.23.0
+torchinfo==1.8.0
+thop==0.1.1.post2209072238
+onnx==1.19.1
+onnxruntime==1.19.2
+mlflow==3.1.4
+psutil==7.2.2
+codecarbon==2.4.2
+pyarrow==20.0.0
+joblib==1.5.3
+pyyaml==6.0.3
